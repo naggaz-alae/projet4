@@ -3,9 +3,828 @@
   <channel>
     <title>Veille des ruptures de médicaments</title>
     <link>https://github.com/naggaz-alae/projet4/blob/main/donnees/RAPPORT.md</link>
-    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 03/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
+    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 04/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <item>
+      <title>🔴 Nouvelle rupture : MAPAKNA LP 20 mg, comprimé à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mapakna-lp-20-mg-comprime-a-liberation-prolongee-nifedipine</link>
+      <description>Statut : Rupture — Laboratoire : LABORATOIRES MAJORELLE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_rupture:61545442:</guid>
+    </item>
+    <item>
+      <title>🔴 Nouvelle rupture : METHERGIN 0,20 mg/1 ml, solution injectable, ampoule</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methergin-0-20-mg-1-ml-solution-injectable-ampoule-boite-de-3-ampoules-methylergometrine-maleate-de</link>
+      <description>Statut : Rupture — Laboratoire : ESSENTIAL PHARMA (M) (MALTE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_rupture:66417119:3400930669624</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : BEFIZAL L.P. 400 mg, comprimé enrobé à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/befizal-l-p-400-mg-comprime-enrobe-a-liberation-prolongee-bezafibrate</link>
+      <description>Statut : Tension — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:62119207:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : CERNEVIT, poudre pour solution injectable ou pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cernevit-poudre-pour-solution-injectable-ou-pour-perfusion-acide-ascorbique-acide-folique-biotine</link>
+      <description>Statut : Tension — Laboratoire : BAXTER</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:61001031:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : COTRIMOXAZOLE TEVA 800 mg/160 mg, comprimé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cotrimoxazole-teva-800-mg-160-mg-comprime-sulfamethoxazole-trimethoprime</link>
+      <description>Statut : Tension — Laboratoire : TEVA SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:67891013:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : DIAZEPAM TEVA 5 mg, comprimé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diazepam-teva-5-mg-comprime-diazepam</link>
+      <description>Statut : Tension — Laboratoire : TEVA SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:66023836:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : DIPENTUM 250 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/dipentum-250-mg-gelule-olsalazine-sodique</link>
+      <description>Statut : Tension — Laboratoire : ATNAHS PHARMA NETHERLANDS (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:63634128:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : INCRELEX 10 mg/ml, solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/increlex-10-mg-ml-solution-injectable-mecasermine</link>
+      <description>Statut : Tension — Laboratoire : ESTEVE PHARMACEUTICALS (ESPAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:66263258:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : MYDRIATICUM 0,5 POUR CENT, collyre [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mydriaticum-0-5-pour-cent-collyre-flacons-de-10-ml-tropicamide</link>
+      <description>Statut : Tension — Laboratoire : THEA</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:62915154:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : NIFEDIPINE ARROW L.P. 30 mg, comprimé pelliculé à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nifedipine-arrow-l-p-30-mg-comprime-pellicule-a-liberation-prolongee-nifedipine</link>
+      <description>Statut : Tension — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:66932763:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : NOZINAN 25 mg, comprimé pelliculé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nozinan-25-mg-comprime-pellicule-secable-levomepromazine-maleate-de</link>
+      <description>Statut : Tension — Laboratoire : NEURAXPHARM FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:67348996:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : ORAVIR 500 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/oravir-500-mg-comprime-pellicule-famciclovir</link>
+      <description>Statut : Tension — Laboratoire : PHOENIX LABS (IRLANDE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:62801318:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : RAPIBLOC 20 mg/2 mL, solution à diluer injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rapibloc-20-mg-2-ml-solution-a-diluer-injectable-landiolol-chlorhydrate-de</link>
+      <description>Statut : Tension — Laboratoire : AMOMED PHARMA (AUTRICHE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:62521323:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : SECTRAL 40 mg/mL, solution buvable en flacon [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/sectral-40-mg-ml-solution-buvable-en-flacon-acebutolol-chlorhydrate-d</link>
+      <description>Statut : Tension — Laboratoire : CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:61969626:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : TAMIFLU 6 mg/ml, poudre pour suspension buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tamiflu-6-mg-ml-poudre-pour-suspension-buvable-oseltamivir-phosphate-d</link>
+      <description>Statut : Tension — Laboratoire : ROCHE REGISTRATION (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:64086275:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : TOXICARB, suspension buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/toxicarb-suspension-buvable-charbon-active</link>
+      <description>Statut : Tension — Laboratoire : SERB</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:60260166:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : XARELTO 1 mg/mL, granulés pour supension buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xarelto-1-mg-ml-granules-pour-suspension-buvable-flacon-de-100-ml-rivaroxaban</link>
+      <description>Statut : Tension — Laboratoire : BAYER AG (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:66751738:3400930219850</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : ZOVIRAX 200 mg/5 mL, suspension buvable en flacon [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zovirax-200-mg-5-ml-suspension-buvable-en-flacon-aciclovir</link>
+      <description>Statut : Tension — Laboratoire : GLAXOSMITHKLINE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:nouvelle_tension:68750987:</guid>
+    </item>
+    <item>
+      <title>⬇️ Amélioration (rupture → tension) : CLOMID 50 mg, comprimé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomid-50-mg-comprime-clomifene-citrate-de</link>
+      <description>Statut : Tension — Laboratoire : LABORATOIRES FIDIA</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:amelioration:65338028:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : ADEMPAS 0,5 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/adempas-0-5-mg-comprime-pellicule-riociguat</link>
+      <description>Statut : Remise à disposition — Laboratoire : BAYER AG (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64832942:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : ATGAM 50 mg/mL, solution à diluer pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/atgam-50-mg-ml-solution-a-diluer-pour-perfusion-immunoglobuline-equine-anti-lymphocyte-t-humain</link>
+      <description>Statut : Remise à disposition — Laboratoire : PFIZER HOLDING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60589496:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIMZIA 200 mg, solution injectable en stylo prérempli [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cimzia-200-mg-solution-injectable-en-stylo-prerempli-certolizumab-pegol</link>
+      <description>Statut : Remise à disposition — Laboratoire : UCB PHARMA BELGIQUE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64386835:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 60120488</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60120488:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 60245890</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60245890:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 60354021</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60354021:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 63301789</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63301789:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 63963814</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63963814:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 64799798</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64799798:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 66299891</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66299891:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 68705771</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68705771:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL ACCORD 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:67971897:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL ALMUS PHARMA 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ALMUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68437921:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL ARROW 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66324953:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL EG LABO 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:67233727:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL TEVA 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63356668:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL ZENTIVA 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA (REPUBLIQUE TCHEQUE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68519902:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CLOPIDOGREL ZF 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZYDUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60124999:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DIAMOX 250 mg, comprimé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-250-mg-comprime-secable-acetazolamide</link>
+      <description>Statut : Remise à disposition — Laboratoire : COOPER (ABRÉGÉ DE COOPERATION PHARMACEUTIQUE FRANCAISE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68693244:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ACCORD 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60457719:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ACCORD 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64381382:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ALMUS 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ALMUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64460239:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ALMUS 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ALMUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60299831:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ARROW 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64468759:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ARROW 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69206159:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE BIOGARAN 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69407386:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE BIOGARAN 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:65419882:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE EG 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:62443668:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE EG 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66334292:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE EVOLUGEN 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EVOLUPHARM</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63954135:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE EVOLUGEN 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EVOLUPHARM</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68738262:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE SANDOZ 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANDOZ</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66982271:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE SANDOZ 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANDOZ</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:62336456:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE TEVA 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63606680:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE TEVA 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69347302:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE VIATRIS SANTE 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60890617:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE VIATRIS SANTE 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63042240:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ZENTIVA 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA (REPUBLIQUE TCHEQUE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:67885003:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ZENTIVA 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA (REPUBLIQUE TCHEQUE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60287277:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ZYDUS 30 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZYDUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69020635:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DULOXETINE ZYDUS 60 mg, gélule gastro-résistante [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZYDUS FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:61620521:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : DUOPLAVIN 75 mg/75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI WINTHROP INDUSTRIE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:61952274:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : ICATIBANT ZENTIVA 30 mg, solution injectable en seringue préremplie [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/icatibant-zentiva-30-mg-solution-injectable-en-seringue-preremplie-1-seringue-preremplie-en-verre-de-3-ml-avec-1-aiguille-icatibant-acetate-d</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:62044509:3400930237557</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : JEXT 300 microgrammes, solution injectable en stylo prérempli [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/jext-300-microgrammes-solution-injectable-en-stylo-prerempli-adrenaline-tartrate-d</link>
+      <description>Statut : Remise à disposition — Laboratoire : ALK ABELLO (DANEMARK)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66693676:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : KYTRIL 3 mg/3 ml, solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kytril-3-mg-3-ml-solution-injectable-1-ampoule-s-en-verre-de-3-ml-granisetron-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ATNAHS PHARMA NETHERLANDS (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69000764:3400933935436</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : LANTUS 100 unités/ ml, solution injectable en cartouche [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lantus-100-unites-ml-solution-injectable-en-cartouche-insuline-glargine-bacterie-escherichia-coli</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI AVENTIS (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:61404477:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : LIKOZAM 1 mg/ml, suspension buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/likozam-1-mg-ml-suspension-buvable-clobazam</link>
+      <description>Statut : Remise à disposition — Laboratoire : TAW PHARMA (IRLANDE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:65899602:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : LONQUEX 6 mg/0,6 mL, solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lonquex-6-mg-0-6-ml-solution-injectable-lipegfilgrastim-bacterie-escherichia-coli</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66910592:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : MICROPAKINE L.P. 500 mg, granulés à libération prolongée en sachet-dose [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/micropakine-l-p-500-mg-granules-a-liberation-prolongee-en-sachet-dose-acide-valproique-sodium-valproate-de-maj</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI WINTHROP INDUSTRIE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69158091:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : MITOXANTRONE ACCORD 2 mg/mL, solution à diluer pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mitoxantrone-accord-2-mg-ml-solution-a-diluer-pour-perfusion-mitoxantrone-chlorhydrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:61760943:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PLAVIX 75 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI WINTHROP INDUSTRIE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63564053:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PLERIXAFOR ARROW 20 mg/mL, solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plerixafor-arrow-20-mg-ml-solution-injectable-plerixafor</link>
+      <description>Statut : Remise à disposition — Laboratoire : EUGIA PHARMA (MALTA) (MALTE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:69389575:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PROPRANOLOL ACCORD 40 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:65135519:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PROPRANOLOL ARROW 40 mg, comprimé pelliculé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63003440:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PROPRANOLOL BIOGARAN 40 mg, comprimé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:67122698:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PROPRANOLOL EG 40 mg, comprimé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66415335:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PROPRANOLOL TEVA 40 mg, comprimé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:67954061:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : VINORELBINE ARROW 10 mg/mL, solution à diluer pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/vinorelbine-arrow-10-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-1-ml-vinorelbine-tartrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EUGIA PHARMA (MALTA) (MALTE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:62924833:3400957381998</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : VINORELBINE ARROW 10 mg/mL, solution à diluer pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/vinorelbine-arrow-10-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-1-ml-vinorelbine-tartrate-de</link>
+      <description>Statut : Remise à disposition — Laboratoire : EUGIA PHARMA (MALTA) (MALTE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:62924833:3400957382070</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : VIROPHTA, préparation pour collyre (lyophilisat et solvant) [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/virophta-preparation-pour-collyre-lyophilisat-et-solvant-trifluridine</link>
+      <description>Statut : Remise à disposition — Laboratoire : HORUS PHARMA</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63833888:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : XEPLION 100 mg, suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xeplion-suspension-injectable-a-liberation-prolongee-paliperidone</link>
+      <description>Statut : Remise à disposition — Laboratoire : JANSSEN CILAG INTERNATIONAL NV</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:66614262:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : XEPLION 150 mg, suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xeplion-suspension-injectable-a-liberation-prolongee-paliperidone</link>
+      <description>Statut : Remise à disposition — Laboratoire : JANSSEN CILAG INTERNATIONAL NV</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:64760254:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : XEPLION 25 mg, suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xeplion-suspension-injectable-a-liberation-prolongee-paliperidone</link>
+      <description>Statut : Remise à disposition — Laboratoire : JANSSEN CILAG INTERNATIONAL NV</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:68716209:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : XEPLION 50 mg, suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xeplion-suspension-injectable-a-liberation-prolongee-paliperidone</link>
+      <description>Statut : Remise à disposition — Laboratoire : JANSSEN CILAG INTERNATIONAL NV</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:65554816:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : XEPLION 75 mg, suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xeplion-suspension-injectable-a-liberation-prolongee-paliperidone</link>
+      <description>Statut : Remise à disposition — Laboratoire : JANSSEN CILAG INTERNATIONAL NV</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:60713079:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : ZYPADHERA 210 mg, poudre et solvant pour suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zypadhera-210-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate</link>
+      <description>Statut : Remise à disposition — Laboratoire : CHEPLAPHARM REGISTRATION (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:remise_a_disposition:63362240:</guid>
+    </item>
+    <item>
+      <title>⚫ Arrêt de commercialisation : KANOKAD 25 UI/mL de facteur IX, poudre et solvant pour solution injectable</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kanokad-25-ui-ml-de-facteur-ix-poudre-et-solvant-pour-solution-injectable-flacon-de-250-ui-10-ml-et-de-500-ui-20-ml</link>
+      <description>Statut : Arrêt de commercialisation — Laboratoire : LFB-BIOMEDICAMENTS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:arret_commercialisation:69321040:3400957386382</guid>
+    </item>
+    <item>
+      <title>⚫ Arrêt de commercialisation : KANOKAD 25 UI/mL de facteur IX, poudre et solvant pour solution injectable</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kanokad-25-ui-ml-de-facteur-ix-poudre-et-solvant-pour-solution-injectable-flacon-de-250-ui-10-ml-et-de-500-ui-20-ml</link>
+      <description>Statut : Arrêt de commercialisation — Laboratoire : LFB-BIOMEDICAMENTS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:arret_commercialisation:69321040:3400957386443</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : ALPROSTADIL INTSEL CHIMOS 0,5 mg/ml, solution injectable</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/alprostadil-intsel-chimos-0-5-mg-ml-solution-injectable-alprostadil</link>
+      <description>Statut : retiré de la liste — Laboratoire : INTSEL CHIMOS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:65806466:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : DOPAMINE VIATRIS 40 mg/ml, solution pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/dopamine-viatris-40-mg-ml-solution-pour-perfusion-dopamine-chlorhydrate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64548283:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : EXTENCILLINE 1,2 MUI, poudre et solvant pour suspension injectable IM [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/extencilline-1-2-mui-poudre-et-solvant-pour-suspension-injectable-im-benzathine-benzylpenicilline</link>
+      <description>Statut : retiré de la liste — Laboratoire : LABORATOIRES DELBERT</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64615821:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : EXTENCILLINE 2,4 MUI, poudre et solvant pour suspension injectable IM</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/extencilline-2-4-mui-poudre-et-solvant-pour-suspension-injectable-im-benzathine-benzylpenicilline</link>
+      <description>Statut : retiré de la liste — Laboratoire : LABORATOIRES DELBERT</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64699367:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : FIASP FLEXTOUCH 100 unités/ml, solution injectable en stylo prérempli [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fiasp-flextouch-100-unites-ml-solution-injectable-en-stylo-prerempli-insuline-asparte-levure-saccharomyces-cerevisiae</link>
+      <description>Statut : retiré de la liste — Laboratoire : NOVO NORDISK (DANEMARK)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:65741417:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : FIASP PUMPCART 100 unités/ml, solution injectable en cartouche [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fiasp-pumpcart-100-unites-ml-solution-injectable-en-cartouche-insuline-asparte-levure-saccharomyces-cerevisiae</link>
+      <description>Statut : retiré de la liste — Laboratoire : NOVO NORDISK (DANEMARK)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64366900:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : FLUVOXAMINE ARROW 100 mg, comprimé pelliculé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluvoxamine-100-mg-comprime-pellicule-secable-fluvoxamine-maleate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:62991472:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IMUKIN 2 x 10&lt;sup&gt;6&lt;/sup&gt; UI (0,1 mg), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/imukin-2-x-106-ui-0-1-mg-solution-injectable-interferon-gamma-1b</link>
+      <description>Statut : retiré de la liste — Laboratoire : CLINIGEN HEALTHCARE (PAYS BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:67401121:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 250 (250 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:63392333:3400933792763</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 350 (350 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64747367:3400933794316</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 350 (350 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64747367:3400933794545</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 350 (350 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:64747367:3400933794774</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 400 (400 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:60495132:3400933795146</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 400 (400 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:60495132:3400933795375</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IOMERON 400 (400 mg Iode/mL), solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/iomeron-150-250-300-350-et-400-mg-iode-ml-solution-injectable-en-100-150-200-250-et-500-ml-iomeprol</link>
+      <description>Statut : retiré de la liste — Laboratoire : BRACCO IMAGING FRANCE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:60495132:3400933795665</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : IPRATROPIUM TEVA 0,5 mg/2 ml ADULTES, solution pour inhalation par nébuliseur en récipient unidose [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ipratropium-teva-0-5-mg-2-ml-adultes-solution-pour-inhalation-par-nebuliseur-en-recipient-unidose-ipratropium-bromure-d</link>
+      <description>Statut : retiré de la liste — Laboratoire : TEVA SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:62345380:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : LYRICA 20 mg/ml, solution buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lyrica-20-mg-ml-solution-buvable-pregabaline</link>
+      <description>Statut : retiré de la liste — Laboratoire : UPJOHN (PAYS-BAS)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:62110699:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : MICROPAKINE L.P. 1 000 mg, granulés à libération prolongée en sachet-dose [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/micropakine-l-p-250-mg-granules-a-liberation-prolongee-en-sachet-dose-acide-valproique-sodium-valproate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : SANOFI WINTHROP INDUSTRIE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:66973735:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : MYDRIATICUM 0,5 POUR CENT, collyre [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mydriaticum-0-5-pour-cent-collyre-flacons-de-10-ml-tropicamide</link>
+      <description>Statut : retiré de la liste — Laboratoire : THEA</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:62915154:3400930694985</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : NORFLOXACINE EG 400 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norfloxacine-eg-400-mg-comprime-pellicule-norfloxacine</link>
+      <description>Statut : retiré de la liste — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:68557867:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/octim-150-microgrammes-dose-solution-pour-pulverisation-nasale-acetate-de-desmopressine-trihydrate</link>
+      <description>Statut : retiré de la liste — Laboratoire : FERRING (FRANCE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:61396361:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : OGIVRI 150 mg, poudre pour solution à diluer pour perfusion [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ogivri-150-mg-poudre-pour-solution-a-diluer-pour-perfusion-trastuzumab</link>
+      <description>Statut : retiré de la liste — Laboratoire : BIOSIMILAR COLLABORATIONS IRELAND (IRLANDE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:60990496:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : OMJJARA 100 mg, comprimé pelliculé</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/omjjara-100-mg-comprime-pellicule-momelotinib-dichlorhydrate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : GLAXOSMITHKLINE TRADING SERVICES (IRLANDE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:67024001:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : PARLODEL 2,5 mg, comprimé sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/parlodel-2-5-mg-comprime-secable-bromocriptine-mesilate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : EXELTIS SANTE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:63369053:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : PERSANTINE 10 mg/2 mL, solution injectable, ampoule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/persantine-10-mg-2-ml-solution-injectable-ampoule-dipyridamole</link>
+      <description>Statut : retiré de la liste — Laboratoire : GLENWOOD GMBH PHARMAZEUTISCHE ERZEUGNISSE</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:68572748:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : PROTEXEL 50 UI/mL, poudre et solvant pour solution injectable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/protexel-50-ui-ml-poudre-et-solvant-pour-solution-injectable-proteine-c-humaine</link>
+      <description>Statut : retiré de la liste — Laboratoire : LFB-BIOMEDICAMENTS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:61716295:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : PYLERA 140 mg/125 mg/125 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/pylera-140-mg-125-mg-125-mg-gelule-bismuth-potassique-sous-citrate-de-metronidazole-tetracycline-chlorhydrate-de</link>
+      <description>Statut : retiré de la liste — Laboratoire : LABORATOIRES JUVISE PHARMACEUTICALS</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:63941426:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : TEGRETOL 20 mg/ml, suspension buvable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tegretol-20-mg-ml-suspension-buvable-carbamazepine</link>
+      <description>Statut : retiré de la liste — Laboratoire : NOVARTIS PHARMA</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:65608566:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : TOUJEO 300 unités/ml DoubleStar, solution injectable en stylo prérempli [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/toujeo-300-unites-ml-doublestar-solution-injectable-en-stylo-prerempli-insuline-glargine-bacterie-escherichia-coli</link>
+      <description>Statut : retiré de la liste — Laboratoire : SANOFI AVENTIS (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:62030744:</guid>
+    </item>
+    <item>
+      <title>🟢 Sortie de la liste : ZYPADHERA 405 mg, poudre et solvant pour suspension injectable à libération prolongée [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zypadhera-405-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate</link>
+      <description>Statut : retiré de la liste — Laboratoire : CHEPLAPHARM REGISTRATION (ALLEMAGNE)</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-04:sortie_de_liste:65023242:</guid>
+    </item>
     <item>
       <title>🟠 Nouvelle tension : CIS 62413408</title>
       <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-furosemide-20-mg-et-40-mg-en-comprimes-furosemide</link>
