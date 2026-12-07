@@ -3,9 +3,9 @@
   <channel>
     <title>Veille des ruptures de médicaments</title>
     <link>https://github.com/naggaz-alae/projet4/blob/main/donnees/RAPPORT.md</link>
-    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 06/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
+    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 07/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0000</lastBuildDate>
     <item>
       <title>🔴 Nouvelle rupture : MAPAKNA LP 20 mg, comprimé à libération prolongée [MITM]</title>
       <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mapakna-lp-20-mg-comprime-a-liberation-prolongee-nifedipine</link>
