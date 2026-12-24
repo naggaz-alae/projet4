@@ -3,9 +3,212 @@
   <channel>
     <title>Veille des ruptures de médicaments</title>
     <link>https://github.com/naggaz-alae/projet4/blob/main/donnees/RAPPORT.md</link>
-    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 23/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
+    <description>Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 24/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:00:00 +0000</lastBuildDate>
+    <item>
+      <title>🔴 Nouvelle rupture : OLANZAPINE ARROW 20 mg, comprimé orodispersible [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/olanzapine-20-mg-comprime-orodispersible-olanzapine</link>
+      <description>Statut : Rupture — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_rupture:61779406:</guid>
+    </item>
+    <item>
+      <title>🔴 Nouvelle rupture : OLANZAPINE VIATRIS 20 mg, comprimé orodispersible [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/olanzapine-20-mg-comprime-orodispersible-olanzapine</link>
+      <description>Statut : Rupture — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_rupture:62639275:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : BOSENTAN ARROW 62,5 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate</link>
+      <description>Statut : Tension — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_tension:62497388:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : BOSENTAN VIATRIS 62,5 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate</link>
+      <description>Statut : Tension — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_tension:69545056:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : CAPVAXIVE, solution injectable en seringue préremplie. Vaccin pneumococcique polyosidique conjugué (21-valent)</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent</link>
+      <description>Statut : Tension — Laboratoire : MERCK SHARP &amp; DOHME (PAYS-BAS)</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_tension:69077052:</guid>
+    </item>
+    <item>
+      <title>🟠 Nouvelle tension : TRACLEER 62,5 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate</link>
+      <description>Statut : Tension — Laboratoire : ACTELION REGISTRATION</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:nouvelle_tension:65100183:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : APIDRA SOLOSTAR 100 unités/ml, solution injectable en stylo prérempli [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/apidra-solostar-100-unites-ml-solution-injectable-en-stylo-prerempli-insuline-glulisine-bacterie-escherichia-coli</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI AVENTIS (ALLEMAGNE)</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:64684582:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 63397978</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:63397978:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : CIS 64158080</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:64158080:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ACCORD 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ACCORD HEALTHCARE FRANCE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:63686057:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ALMUS 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:63730233:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ARROW 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:66221750:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ARROW LAB 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ARROW GENERIQUES</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:66652957:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE BIOGARAN 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:60338857:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE BIOGARAN 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : BIOGARAN</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:63517071:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE CRISTERS 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : CRISTERS</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:67839212:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE CRISTERS 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : CRISTERS</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:66683810:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE EG 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:66375339:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE EG 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : EG LABO - LABORATOIRES EUROGENERICS</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:68417826:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE SANDOZ 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANDOZ</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:62931849:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE SANDOZ 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANDOZ</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:60848874:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE TEVA 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:60681934:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE TEVA SANTE 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : TEVA SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:65436675:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE VIATRIS 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:69742178:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE VIATRIS 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : VIATRIS SANTE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:66645368:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ZENTIVA 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA FRANCE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:68791941:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ZENTIVA 20 mg, gélule [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZENTIVA FRANCE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:67006875:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : FLUOXETINE ZYDUS 20 mg, comprimé dispersible sécable [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine</link>
+      <description>Statut : Remise à disposition — Laboratoire : ZYDUS FRANCE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:64521852:</guid>
+    </item>
+    <item>
+      <title>🟢 Remise à disposition : PLAQUENIL 200 mg, comprimé pelliculé [MITM]</title>
+      <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d</link>
+      <description>Statut : Remise à disposition — Laboratoire : SANOFI WINTHROP INDUSTRIE</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24:remise_a_disposition:67767535:</guid>
+    </item>
     <item>
       <title>🟠 Nouvelle tension : BETAMETHASONE BIOGARAN 0,05 %, crème [MITM]</title>
       <link>https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de</link>
