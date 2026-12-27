@@ -1,16 +1,16 @@
-# Veille des ruptures de médicaments — 26/12/2026
+# Veille des ruptures de médicaments — 27/12/2026
 
 | Indicateur | Valeur |
 |---|---|
 | Présentations en rupture | 54 |
 | Présentations en tension | 456 |
 | dont médicaments d'intérêt thérapeutique majeur | 438 |
-| Ancienneté médiane des indisponibilités | 646 jours |
+| Ancienneté médiane des indisponibilités | 647 jours |
 | Durée médiane des épisodes terminés (142) | 113 jours |
 
 ## Changements
 
-_Aucun changement depuis le 25/12/2026._
+_Aucun changement depuis le 26/12/2026._
 
 ## Indisponibilités par classe thérapeutique
 
@@ -44,4 +44,4 @@ _Aucun changement depuis le 25/12/2026._
 
 ---
 
-_Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 26/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM._
+_Source : ANSM, Base de données publique des médicaments (licence Etalab 2.0), données du 27/12/2026. Outil d'information indépendant, non affilié à l'ANSM. La référence officielle reste le site de l'ANSM._
